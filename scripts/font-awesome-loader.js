@@ -1,17 +1,17 @@
+// public/scripts/font-awesome-loader.js
 /**
- * Optimized Font Awesome loader script
- * Ensures icons are properly loaded in both development and production
- * File: scripts/font-awesome-loader.js
+ * Font Awesome Loader - Script unificado
+ * Maneja la carga de Font Awesome con fallbacks robustos
  */
-
 (function () {
-    // Configuration
-    const FONT_AWESOME_VERSION = '6.4.0';
-    const CDN_BASE_URL = 'https://cdnjs.cloudflare.com/ajax/libs/font-awesome';
-    const FALLBACK_CSS_URL = '/styles/font-awesome-fallback.css';
-    const MINIMAL_CSS_URL = '/styles/font-awesome-minimal.css';
+    // Configuración
+    const FA_VERSION = '6.4.0';
+    const CDN_URL = 'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/' + FA_VERSION + '/css/all.min.css';
+    const LOCAL_URL = '/styles/font-awesome-minimal.css';
+    const FALLBACK_URL = '/styles/font-awesome-fallback.css';
+    const INTEGRITY = 'sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==';
 
-    // Helper function to load CSS with error handling
+    // Función para cargar CSS con manejo de errores
     function loadCSS(url, integrity = null, crossorigin = null) {
         return new Promise((resolve, reject) => {
             const link = document.createElement('link');
@@ -20,82 +20,79 @@
 
             if (integrity) {
                 link.integrity = integrity;
-            }
-
-            if (crossorigin) {
-                link.crossOrigin = crossorigin;
+                link.crossOrigin = crossorigin || 'anonymous';
             }
 
             link.onload = () => {
-                console.log(`[Font Awesome] Loaded: ${url}`);
+                console.log('[Font Awesome] Cargado: ' + url);
                 resolve(link);
             };
 
             link.onerror = () => {
-                console.warn(`[Font Awesome] Failed to load: ${url}`);
-                reject(new Error(`Failed to load ${url}`));
+                console.warn('[Font Awesome] Error cargando: ' + url);
+                reject(new Error('Failed to load ' + url));
             };
 
             document.head.appendChild(link);
         });
     }
 
-    // Load fallback CSS first to ensure basic icon functionality
-    loadCSS(FALLBACK_CSS_URL)
+    // Estrategia de carga: fallback → minimal → CDN
+    loadCSS(FALLBACK_URL)
         .then(() => {
-            console.log('[Font Awesome] Fallback CSS loaded successfully');
-
-            // Then load minimal custom build with only necessary icons
-            return loadCSS(MINIMAL_CSS_URL);
+            // Luego carga minimal (optimizado)
+            return loadCSS(LOCAL_URL);
         })
         .then(() => {
-            console.log('[Font Awesome] Minimal CSS loaded successfully');
-
-            // Finally try to load from CDN for complete icon set
-            // Use integrity hash for security
-            return loadCSS(
-                `${CDN_BASE_URL}/${FONT_AWESOME_VERSION}/css/all.min.css`,
-                'sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==',
-                'anonymous'
-            );
-        })
-        .then(() => {
-            console.log('[Font Awesome] CDN version loaded successfully');
-            document.documentElement.classList.add('fa-loaded');
+            // Finalmente intenta cargar CDN completo
+            return loadCSS(CDN_URL, INTEGRITY, 'anonymous')
+                .then(() => {
+                    document.documentElement.classList.add('fa-loaded');
+                })
+                .catch(error => {
+                    console.warn('[Font Awesome] Usando solo versión local');
+                    document.documentElement.classList.add('fa-minimal');
+                });
         })
         .catch(error => {
-            // If CDN fails, we still have the minimal version
-            console.warn('[Font Awesome] Could not load complete icon set from CDN:', error);
-            console.info('[Font Awesome] Using minimal icon set only');
-            document.documentElement.classList.add('fa-minimal');
+            console.error('[Font Awesome] Error en carga principal, intentando CDN:', error);
+
+            // Intento directo desde CDN como fallback
+            loadCSS(CDN_URL, INTEGRITY, 'anonymous')
+                .then(() => {
+                    document.documentElement.classList.add('fa-loaded');
+                })
+                .catch(error => {
+                    console.error('[Font Awesome] Fallo completo. Usando emojis fallback:', error);
+                    injectFallbackIcons();
+                });
         });
 
-    // Check if font files are loaded correctly
+    // Verificar que las fuentes existan localmente
     const REQUIRED_FONTS = [
         '/styles/fonts/fa-solid-900.woff2',
         '/styles/fonts/fa-brands-400.woff2'
     ];
 
-    // Verify font files are available
     Promise.all(
         REQUIRED_FONTS.map(fontUrl =>
             fetch(fontUrl, { method: 'HEAD' })
                 .then(response => {
                     if (!response.ok) {
-                        throw new Error(`Font file ${fontUrl} not available`);
+                        throw new Error('Font file ' + fontUrl + ' not available');
                     }
                     return true;
                 })
                 .catch(error => {
-                    console.warn(`[Font Awesome] ${error.message}`);
+                    console.warn('[Font Awesome] ' + error.message);
                     return false;
                 })
         )
     ).then(results => {
-        const allFontsAvailable = results.every(result => result === true);
-        if (!allFontsAvailable) {
-            console.warn('[Font Awesome] Some font files are missing, using CDN fallback');
-            // Add CSS to use CDN fonts as fallback
+        if (!results.every(result => result === true)) {
+            console.warn('[Font Awesome] Algunas fuentes faltan, usando fuentes CDN');
+
+            // Fuentes CDN como fallback
             const style = document.createElement('style');
             style.textContent = `
                 @font-face {
@@ -103,7 +100,7 @@
                     font-style: normal;
                     font-weight: 900;
                     font-display: swap;
-                    src: url('${CDN_BASE_URL}/${FONT_AWESOME_VERSION}/webfonts/fa-solid-900.woff2') format('woff2');
+                    src: url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/webfonts/fa-solid-900.woff2') format('woff2');
                 }
                 
                 @font-face {
@@ -111,10 +108,28 @@
                     font-style: normal;
                     font-weight: 400;
                     font-display: swap;
-                    src: url('${CDN_BASE_URL}/${FONT_AWESOME_VERSION}/webfonts/fa-brands-400.woff2') format('woff2');
+                    src: url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/webfonts/fa-brands-400.woff2') format('woff2');
                 }
             `;
             document.head.appendChild(style);
         }
     });
+
+    // Último recurso: emojis unicode como fallback
+    function injectFallbackIcons() {
+        const style = document.createElement('style');
+        style.textContent = `
+            .fas, .fab { display: inline-block; width: 1em; height: 1em; }
+            .fa-user:before { content: "👤"; }
+            .fa-envelope:before { content: "✉️"; }
+            .fa-linkedin:before { content: "📎"; }
+            .fa-github:before { content: "🔄"; }
+            .fa-download:before { content: "⬇️"; }
+            .fa-code:before { content: "🧩"; }
+            .fa-graduation-cap:before { content: "🎓"; }
+            .fa-language:before { content: "🌐"; }
+        `;
+        document.head.appendChild(style);
+        document.documentElement.classList.add('fa-fallback');
+    }
 })();
