@@ -115,7 +115,7 @@ a Netlify deploy preview with a Lighthouse run:
 ## 🕰️ History
 
 The commits go back to March 2025. [oriolmacias.dev/evolution](https://oriolmacias.dev/evolution) shows five
-versions side by side. This repository was created in January 2027 from a private one, without some internal
+of those versions. This repository was created in January 2027 from a private one, without some internal
 notes and files: pull request numbers up to #151 in commit messages refer to that one.
 
 ## 📄 License

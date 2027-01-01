@@ -52,10 +52,10 @@ export const SITE_VERSIONS: SiteVersion[] = [
             de: "Drei Sprachen und ein viel zu großes Foto",
         },
         body: {
-            en: "Spanish and French arrived, with real data and a CV to download. It was also the slowest version: the photo alone took 3.9 MB.",
-            es: "Llegaron el español y el francés, los datos reales y el CV para descargar. También fue la versión más pesada: solo la foto ocupaba 3,9 MB.",
-            fr: "L'espagnol et le français sont arrivés, avec de vraies données et un CV à télécharger. C'était aussi la version la plus lourde : la photo pesait à elle seule 3,9 Mo.",
-            de: "Spanisch und Französisch kamen dazu, mit echten Daten und einem Lebenslauf zum Herunterladen. Es war auch die schwerste Version: Allein das Foto hatte 3,9 MB.",
+            en: "Spanish and French arrived, along with my real details and photo. It was also the heaviest version: the photo alone took 3.9 MB.",
+            es: "Llegaron el español y el francés, mis datos reales y mi foto. También fue la versión más pesada: solo la foto ocupaba 3,9 MB.",
+            fr: "L'espagnol et le français sont arrivés, avec mes vraies informations et ma photo. C'était aussi la version la plus lourde : la photo pesait à elle seule 3,9 Mo.",
+            de: "Spanisch und Französisch kamen dazu, mit meinen echten Angaben und meinem Foto. Es war auch die schwerste Version: Allein das Foto hatte 3,9 MB.",
         },
     },
     {
@@ -92,7 +92,7 @@ export const SITE_VERSIONS: SiteVersion[] = [
         body: {
             en: "The first screen now says what I do, where I am and when I could start. The blog opened, and Google Analytics went away with its cookies.",
             es: "La portada ya dice qué hago, dónde estoy y cuándo podría empezar. Se abrió el blog y desapareció Google Analytics, con sus cookies.",
-            fr: "Le premier écran indique désormais ce que je fais, où je suis et quand je pourrais commencer. Le blog a ouvert, et Google Analytics a disparu avec ses cookies.",
+            fr: "Le premier écran indique désormais ce que je fais, où je suis et quand je pourrais commencer. Le blog a été lancé, et Google Analytics a disparu avec ses cookies.",
             de: "Der erste Bildschirm zeigt jetzt, was ich mache, wo ich bin und wann ich anfangen könnte. Der Blog ging online, und Google Analytics verschwand samt Cookies.",
         },
     },
@@ -109,10 +109,10 @@ export const SITE_VERSIONS: SiteVersion[] = [
             de: "Heute",
         },
         body: {
-            en: "More posts, corrected CV facts, a legal notice and wider pages for reading. Every change goes through automatic checks for colour contrast, translations and code errors before it is published.",
-            es: "Más artículos, datos del CV corregidos, un aviso legal y páginas más anchas para leer. Antes de publicarse, cada cambio pasa comprobaciones automáticas de contraste, traducciones y errores de código.",
-            fr: "Plus d'articles, des informations du CV corrigées, des mentions légales et des pages plus larges pour la lecture. Avant d'être publié, chaque changement passe des contrôles automatiques de contraste, de traductions et d'erreurs de code.",
-            de: "Mehr Beiträge, korrigierte Angaben im Lebenslauf, ein Impressum und breitere Seiten zum Lesen. Vor der Veröffentlichung durchläuft jede Änderung automatische Prüfungen auf Kontrast, Übersetzungen und Codefehler.",
+            en: "More posts, corrected CV facts, a legal notice and wider pages for reading. Every change goes through automatic checks for colour contrast, translations and code errors.",
+            es: "Más artículos, datos del CV corregidos, un aviso legal y páginas más anchas para leer. Cada cambio pasa comprobaciones automáticas de contraste, traducciones y errores de código.",
+            fr: "Plus d'articles, des informations du CV corrigées, des mentions légales et des pages plus larges pour la lecture. Chaque changement passe des contrôles automatiques de contraste, de traductions et d'erreurs de code.",
+            de: "Mehr Beiträge, korrigierte Angaben im Lebenslauf, ein Impressum und breitere Seiten zum Lesen. Jede Änderung durchläuft automatische Prüfungen auf Kontrast, Übersetzungen und Codefehler.",
         },
     },
 ];
