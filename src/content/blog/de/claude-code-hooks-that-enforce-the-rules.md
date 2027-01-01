@@ -8,7 +8,7 @@ draft: false
 
 <!-- Deutsche Übersetzung des englischen Beitrags (src/content/blog/en). KI-Übersetzung, vom Autor noch nicht geprüft. -->
 
-Nach [dem Orchestrierungsexperiment](/de/blog/building-a-claude-code-orchestrator) habe ich eines behalten: eine persönliche Schicht auf [Claude Code](https://www.anthropic.com/claude-code), die ich Poneglyph nenne. Sie ist [öffentlich auf GitHub](https://github.com/MaciWP/poneglyph). Sie enthält eine `CLAUDE.md` mit meinen Arbeitsregeln, einen Output-Style, 21 Skills und eine Reihe von Hooks. Dieser Beitrag handelt von den Hooks, denn sie sind der Teil, der das Verhalten des Agenten verändert hat.
+Nach [dem Orchestrierungsexperiment](/de/blog/building-a-claude-code-orchestrator) habe ich eines behalten: eine persönliche Schicht auf [Claude Code](https://www.anthropic.com/claude-code), die ich Poneglyph nenne. Sie ist [öffentlich auf GitHub](https://github.com/oriolmaciasdev/poneglyph). Sie enthält eine `CLAUDE.md` mit meinen Arbeitsregeln, einen Output-Style, 21 Skills und eine Reihe von Hooks. Dieser Beitrag handelt von den Hooks, denn sie sind der Teil, der das Verhalten des Agenten verändert hat.
 
 ## Geschriebene Regeln sind Vorschläge
 

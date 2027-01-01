@@ -20,6 +20,7 @@ const lang = 'en';
 const header = messages(lang).header;
 const { jobTitle, summary } = header;
 const email = profile.contacts[0].value;
+const withoutProtocol = (url: string) => url.replace('https://', '');
 
 const experiences = getExperiences(lang);
 const education = getPrimaryEducation(lang);
@@ -101,9 +102,9 @@ const proTitles = professional.map((p) => p.title).join(', ');
         <div class="role">{jobTitle}</div>
         <div class="meta">
           <a href={`mailto:${email}`}>{email}</a>
-          <span class="sep">·</span>linkedin.com/in/oriolmaciasbadosa
-          <span class="sep">·</span>github.com/MaciWP
-          <span class="sep">·</span>oriolmacias.dev
+          <span class="sep">·</span><a href={profile.linkedin}>{withoutProtocol(profile.linkedin)}</a>
+          <span class="sep">·</span><a href={profile.github}>{withoutProtocol(profile.github)}</a>
+          <span class="sep">·</span><a href="https://oriolmacias.dev">oriolmacias.dev</a>
         </div>
         <div class="meta" style="margin-top:3px;">
           {header.location}<span class="sep">·</span>{header.nationality}<span class="sep">·</span>{header.workPermit}<span class="sep">·</span>{header.bornIn} {profile.dateOfBirth}<span class="sep">·</span>{header.noticePeriod}<span class="sep">·</span>{header.relocation}

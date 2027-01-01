@@ -6,7 +6,6 @@
 
 [![Live site](https://img.shields.io/badge/live-oriolmacias.dev-D83333?style=for-the-badge)](https://oriolmacias.dev)
 
-[![CI](https://github.com/MaciWP/CV_Astro/actions/workflows/ci.yml/badge.svg)](https://github.com/MaciWP/CV_Astro/actions/workflows/ci.yml)
 ![Lighthouse 100 ×5](https://img.shields.io/badge/Lighthouse-100%20×%205-success?logo=lighthouse&logoColor=white)
 ![Astro](https://img.shields.io/badge/Astro-7-BC52EE?logo=astro&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38BDF8?logo=tailwindcss&logoColor=white)
@@ -54,8 +53,6 @@ Add a real screenshot at docs/preview.png and uncomment:
 > Requires **Node 24+** and **pnpm 11** (bundled via Corepack).
 
 ```bash
-git clone https://github.com/MaciWP/CV_Astro.git
-cd CV_Astro
 pnpm install
 pnpm run dev        # http://localhost:4321
 ```
@@ -119,4 +116,4 @@ MIT — see [LICENSE](LICENSE).
 ## 📫 Contact
 
 **Oriol Macias** · [oriolmacias.dev](https://oriolmacias.dev) · [oriolomb@gmail.com](mailto:oriolomb@gmail.com)
-· [LinkedIn](https://linkedin.com/in/oriolmaciasbadosa) · [GitHub](https://github.com/MaciWP)
+· [LinkedIn](https://linkedin.com/in/oriolmaciasbadosa) · [GitHub](https://github.com/oriolmaciasdev)

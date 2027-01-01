@@ -65,4 +65,4 @@ Les agents ont échoué à écrire, mais ils sont bons pour lire et vérifier, e
 
 Je crois toujours à l'idée d'équipe. Des agents qui se répartissent le travail et se parlent, c'est l'avenir sur lequel je parierais. Pour l'instant, c'est aussi la partie la moins mûre : les agents communiquent à peine, ils ne peuvent ni prendre des rôles spécialisés ni déléguer à leur tour, et tout le mode reste expérimental et coûteux. Je ne vais donc pas le forcer. Je garde l'écriture inline, je laisse les agents lire et vérifier là où ils marchent déjà bien, et je mesure le coût pour voir quand la délégation devient rentable. Quand l'outil et mes mesures seront prêts, je réessaierai le modèle d'équipe.
 
-Le système dont parle ce billet s'appelle [Poneglyph](https://github.com/MaciWP/poneglyph), et il est public.
+Le système dont parle ce billet s'appelle [Poneglyph](https://github.com/oriolmaciasdev/poneglyph), et il est public.

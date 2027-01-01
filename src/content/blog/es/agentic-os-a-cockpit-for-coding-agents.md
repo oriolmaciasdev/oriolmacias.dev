@@ -8,14 +8,14 @@ draft: true
 
 <!--
   OWNER NOTE (not rendered): translation of the en post; same sources
-  (MaciWP/agentic-os README.md and ADRs 0003, 0008 and 0013, read on
+  (oriolmaciasdev/agentic-os README.md and ADRs 0003, 0008 and 0013, read on
   2026-10-26). Set pubDate with the en post. Check the first two paragraphs:
   they describe your day in your voice.
 -->
 
 En un día normal tengo varios agentes de código trabajando a la vez: Claude Code con un ticket, Codex con otro y un tercero revisando una pull request. Cada uno corre en su terminal y cada uno se para de vez en cuando a esperarme. Lo que me costaba tiempo era averiguar cuál había terminado, cuál me pedía un permiso y cuál seguía trabajando.
 
-Por eso hice [Agentic OS](https://github.com/MaciWP/agentic-os), una app local que reúne en una ventana mis tickets, las pull requests, las notas, los prompts guardados y las terminales de los agentes. Responde a una pregunta: ¿qué necesita mi atención ahora? Es una app de un solo usuario en `localhost`, hecha con Bun, Hono, SQLite y React 19, y cada decisión de arquitectura tiene su ADR en el repo, 16 hasta ahora. Tres de ellas marcaron todo lo demás.
+Por eso hice [Agentic OS](https://github.com/oriolmaciasdev/agentic-os), una app local que reúne en una ventana mis tickets, las pull requests, las notas, los prompts guardados y las terminales de los agentes. Responde a una pregunta: ¿qué necesita mi atención ahora? Es una app de un solo usuario en `localhost`, hecha con Bun, Hono, SQLite y React 19, y cada decisión de arquitectura tiene su ADR en el repo, 16 hasta ahora. Tres de ellas marcaron todo lo demás.
 
 ## 1. Las terminales viven en su propio proceso
 
@@ -51,6 +51,6 @@ Una regla así solo se cumple si algo la comprueba, así que un test vigila las 
 
 La costumbre que mantendría es escribir un ADR por decisión. Cada uno recoge las opciones que descartó y por qué, y lo que la decisión no da, como los límites de arriba. Cuando una opción descartada vuelve a parecer buena idea, el razonamiento ya está escrito.
 
-El repo tiene más de 2.000 tests unitarios y 44 specs end-to-end con Playwright, y `bun run check` ejecuta la comprobación de tipos, Biome y los tests unitarios. El código se puede leer en [github.com/MaciWP/agentic-os](https://github.com/MaciWP/agentic-os).
+El repo tiene más de 2.000 tests unitarios y 44 specs end-to-end con Playwright, y `bun run check` ejecuta la comprobación de tipos, Biome y los tests unitarios. El código se puede leer en [github.com/oriolmaciasdev/agentic-os](https://github.com/oriolmaciasdev/agentic-os).
 
 También en este blog: [Hooks de Claude Code: convertir reglas escritas en reglas que el agente no puede saltarse](/es/blog/claude-code-hooks-that-enforce-the-rules) y [Construir una capa de orquestación para Claude Code: una retrospectiva honesta](/es/blog/building-a-claude-code-orchestrator).

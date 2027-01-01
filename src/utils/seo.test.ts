@@ -116,7 +116,7 @@ describe("structured data generators", () => {
         const person = generatePersonStructuredData();
         expect(person["@type"]).toBe("Person");
         expect(person.jobTitle).toBe("Senior Backend Developer");
-        expect(person.sameAs).toContain("https://github.com/MaciWP");
+        expect(person.sameAs).toContain("https://github.com/oriolmaciasdev");
         expect(person.sameAs).toContain(
             "https://linkedin.com/in/oriolmaciasbadosa",
         );

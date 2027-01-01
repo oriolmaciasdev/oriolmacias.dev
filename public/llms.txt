@@ -24,8 +24,8 @@ From systems administration to backend engineering. For the past several years I
 - AI / LLM: Claude Code (daily driver), LLM integration into production products, agentic tooling (Agentic OS and Poneglyph — TypeScript/Bun)
 
 **Selected Projects**
-- [Agentic OS](https://github.com/MaciWP/agentic-os): Local cockpit for working with several coding agents at once: Jira tickets, GitHub pull requests and live agent terminals (Claude Code, Codex, Grok) in one window. Bun, Hono, SQLite, React 19; 16 ADRs and 1,800+ tests.
-- [Poneglyph](https://github.com/MaciWP/poneglyph): Personal orchestration layer for AI coding agents (Claude Code): skills, hooks, rules, and multi-agent workflows that turn an LLM into a disciplined engineering co-worker. TypeScript/Bun.
+- [Agentic OS](https://github.com/oriolmaciasdev/agentic-os): Local cockpit for working with several coding agents at once: Jira tickets, GitHub pull requests and live agent terminals (Claude Code, Codex, Grok) in one window. Bun, Hono, SQLite, React 19; 16 ADRs and 1,800+ tests.
+- [Poneglyph](https://github.com/oriolmaciasdev/poneglyph): Personal orchestration layer for AI coding agents (Claude Code): skills, hooks, rules, and multi-agent workflows that turn an LLM into a disciplined engineering co-worker. TypeScript/Bun.
 - **Card Vision Tracker** — Computer-vision app for real-time card detection and score tracking using ONNX models. Python, Kivy, ONNX.
 - **Professional work at Bjumper** — DCIM and integration platforms (iTRACS, ThinkData, HPE IMC, VMware, PowerIQ, NFC asset management, an SNMP device monitor with autodiscovery). Repositories are private under confidentiality agreements.
 
@@ -62,4 +62,4 @@ From systems administration to backend engineering. For the past several years I
 - [CV (PDF)](https://oriolmacias.dev/OriolMacias_CV.pdf)
 - [Email](mailto:oriolomb@gmail.com)
 - [LinkedIn](https://linkedin.com/in/oriolmaciasbadosa)
-- [GitHub](https://github.com/MaciWP)
+- [GitHub](https://github.com/oriolmaciasdev)

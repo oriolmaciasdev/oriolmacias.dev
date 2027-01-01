@@ -8,7 +8,7 @@ draft: true
 
 <!--
   OWNER NOTE (not rendered): every fact below comes from the public repo
-  MaciWP/agentic-os: README.md and docs/adr/0003-terminals.md,
+  oriolmaciasdev/agentic-os: README.md and docs/adr/0003-terminals.md,
   0008-agent-state-resume-usage.md and 0013-state-ownership.md, read on
   2026-10-26. No employer data. pubDate is a placeholder for week 3 of the
   visibility plan; set the real date when you publish. Check the first two
@@ -18,7 +18,7 @@ draft: true
 
 On a normal day I have several coding agents running at once: Claude Code on one ticket, Codex on another, a third one reviewing a pull request. Each runs in its own terminal, and each stops now and then to wait for me. What cost me time was finding out which one had finished, which one was asking for a permission, and which one was still working.
 
-So I built [Agentic OS](https://github.com/MaciWP/agentic-os), a local app that puts my tickets, pull requests, notes, saved prompts and the agent terminals in one window. It answers one question: what needs me now? It is a single-user app on `localhost`, built with Bun, Hono, SQLite and React 19, and every architectural decision has an ADR in the repo, 16 so far. Three of them shaped the rest.
+So I built [Agentic OS](https://github.com/oriolmaciasdev/agentic-os), a local app that puts my tickets, pull requests, notes, saved prompts and the agent terminals in one window. It answers one question: what needs me now? It is a single-user app on `localhost`, built with Bun, Hono, SQLite and React 19, and every architectural decision has an ADR in the repo, 16 so far. Three of them shaped the rest.
 
 ## 1. The terminals live in their own process
 
@@ -54,6 +54,6 @@ A rule like this only holds if something checks it, so a test enforces the brows
 
 The habit I would keep is the ADR for each decision. Each one records the options it rejected and why, and states what the decision does not give me, like the limits above. When a rejected option looks attractive again, the reasoning is already written down.
 
-The repo has more than 2,000 unit tests and 44 Playwright end-to-end specs, and `bun run check` runs the type check, Biome and the unit tests. The code is public to read at [github.com/MaciWP/agentic-os](https://github.com/MaciWP/agentic-os).
+The repo has more than 2,000 unit tests and 44 Playwright end-to-end specs, and `bun run check` runs the type check, Biome and the unit tests. The code is public to read at [github.com/oriolmaciasdev/agentic-os](https://github.com/oriolmaciasdev/agentic-os).
 
 Also on this blog: [Claude Code hooks: turning written rules into ones the agent can't skip](/blog/claude-code-hooks-that-enforce-the-rules) and [Building an orchestration layer for Claude Code: an honest retrospective](/blog/building-a-claude-code-orchestrator).

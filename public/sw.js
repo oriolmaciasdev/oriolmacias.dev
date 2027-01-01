@@ -8,7 +8,7 @@
  */
 
 // Bump the version to invalidate old caches on activate.
-const STATIC_CACHE = 'oriol-cv-static-v6';
+const STATIC_CACHE = 'oriol-cv-static-v7';
 const ASSET_CACHE = 'oriol-cv-assets-v6';
 const VALID_CACHES = [STATIC_CACHE, ASSET_CACHE];
 

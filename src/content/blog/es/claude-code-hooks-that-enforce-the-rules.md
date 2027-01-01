@@ -12,7 +12,7 @@ draft: false
   sobre 14 días de tus transcripciones. Revisa y pon draft: false.
 -->
 
-Después de [mi experimento de orquestación](/es/blog/building-a-claude-code-orchestrator) me quedé con una cosa: una capa personal encima de [Claude Code](https://www.anthropic.com/claude-code) que llamo Poneglyph. Es [pública en GitHub](https://github.com/MaciWP/poneglyph). Tiene un `CLAUDE.md` con mis reglas de trabajo, un estilo de respuesta, 21 skills y unos cuantos hooks. Este post va de los hooks, porque son lo que de verdad ha cambiado cómo se comporta el agente.
+Después de [mi experimento de orquestación](/es/blog/building-a-claude-code-orchestrator) me quedé con una cosa: una capa personal encima de [Claude Code](https://www.anthropic.com/claude-code) que llamo Poneglyph. Es [pública en GitHub](https://github.com/oriolmaciasdev/poneglyph). Tiene un `CLAUDE.md` con mis reglas de trabajo, un estilo de respuesta, 21 skills y unos cuantos hooks. Este post va de los hooks, porque son lo que de verdad ha cambiado cómo se comporta el agente.
 
 ## Las reglas escritas son sugerencias
 

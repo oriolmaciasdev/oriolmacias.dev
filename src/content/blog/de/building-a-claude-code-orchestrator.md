@@ -65,4 +65,4 @@ Beim Schreiben sind die Agenten gescheitert, aber Lesen und Prüfen können sie 
 
 An die Team-Idee glaube ich weiterhin. Agenten, die sich die Arbeit teilen und miteinander reden, sind die Zukunft, auf die ich setzen würde. Im Moment ist das aber auch der unreifste Teil: Agenten kommunizieren kaum, sie können keine spezialisierten Rollen übernehmen oder selbst weiter delegieren, und der ganze Modus ist experimentell und teuer. Also werde ich ihn nicht erzwingen. Ich halte das Schreiben inline, lasse Agenten dort lesen und prüfen, wo sie schon gut funktionieren, und messe die Kosten, um zu sehen, wann sich Delegieren lohnt. Wenn das Werkzeug und meine Messungen so weit sind, probiere ich das Team-Modell wieder aus.
 
-Das System, um das es in diesem Beitrag geht, heißt [Poneglyph](https://github.com/MaciWP/poneglyph) und ist öffentlich.
+Das System, um das es in diesem Beitrag geht, heißt [Poneglyph](https://github.com/oriolmaciasdev/poneglyph) und ist öffentlich.

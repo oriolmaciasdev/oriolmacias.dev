@@ -8,7 +8,7 @@
 export const SITE_URL = "https://oriolmacias.dev";
 
 const email = "oriolomb@gmail.com";
-const github = "https://github.com/MaciWP";
+const github = "https://github.com/oriolmaciasdev";
 const linkedin = "https://linkedin.com/in/oriolmaciasbadosa";
 
 export const profile = {
@@ -20,6 +20,6 @@ export const profile = {
   contacts: [
     { type: "email", value: email, url: `mailto:${email}`, icon: "envelope" },
     { type: "linkedin", value: "oriolmaciasbadosa", url: linkedin, icon: "linkedin" },
-    { type: "github", value: "MaciWP", url: github, icon: "github" },
+    { type: "github", value: "oriolmaciasdev", url: github, icon: "github" },
   ],
 } as const;

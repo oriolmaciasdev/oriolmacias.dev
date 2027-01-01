@@ -13,7 +13,7 @@ draft: false
   shipping this site. Correct anything that reads wrong, then set draft: false.
 -->
 
-After [the orchestration experiment](/blog/building-a-claude-code-orchestrator) I kept one thing: a personal layer on top of [Claude Code](https://www.anthropic.com/claude-code) that I call Poneglyph. It is [public on GitHub](https://github.com/MaciWP/poneglyph). It holds a `CLAUDE.md` with my working rules, an output style, 21 skills and a set of hooks. This post is about the hooks, because they are the part that changed how the agent behaves.
+After [the orchestration experiment](/blog/building-a-claude-code-orchestrator) I kept one thing: a personal layer on top of [Claude Code](https://www.anthropic.com/claude-code) that I call Poneglyph. It is [public on GitHub](https://github.com/oriolmaciasdev/poneglyph). It holds a `CLAUDE.md` with my working rules, an output style, 21 skills and a set of hooks. This post is about the hooks, because they are the part that changed how the agent behaves.
 
 ## Written rules are suggestions
 

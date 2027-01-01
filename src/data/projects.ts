@@ -42,7 +42,7 @@ const personalProjectsData = [
         },
         technologies: ["TypeScript", "Bun", "Hono", "SQLite", "React", "Vite", "Playwright"],
         icon: "desktop",
-        githubUrl: "https://github.com/MaciWP/agentic-os",
+        githubUrl: "https://github.com/oriolmaciasdev/agentic-os",
         highlight: true,
         keyFeatures: {
             en: [
@@ -97,7 +97,7 @@ const personalProjectsData = [
         },
         technologies: ["TypeScript", "Bun", "Claude Code", "LLM", "AI Agents"],
         icon: "cogs",
-        githubUrl: "https://github.com/MaciWP/poneglyph",
+        githubUrl: "https://github.com/oriolmaciasdev/poneglyph",
         highlight: true,
         keyFeatures: {
             en: [
@@ -148,7 +148,6 @@ const personalProjectsData = [
         },
         technologies: ["Astro", "Tailwind CSS", "TypeScript", "i18n", "PWA"],
         icon: "id-card",
-        githubUrl: "https://github.com/MaciWP/CV_Astro",
         highlight: true,
         keyFeatures: {
             en: [

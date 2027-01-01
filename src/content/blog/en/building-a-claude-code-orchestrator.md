@@ -75,6 +75,6 @@ Agents did fail at writing, but they are good at reading and checking, and that 
 
 I still believe in the team idea. Agents that split the work and talk to each other is the future I'd bet on. Right now it is also the least mature part: agents barely communicate, they can't take on specialized roles or delegate further, and the whole mode is experimental and expensive. So I won't force it. I'll keep the writing inline, let agents do the reading and checking where they already work well, and measure the cost so I can see when delegation pays off. When the tooling and my measurements are ready, I'll try the team model again.
 
-The system this post is about is [Poneglyph](https://github.com/MaciWP/poneglyph), and it's public.
+The system this post is about is [Poneglyph](https://github.com/oriolmaciasdev/poneglyph), and it's public.
 
 What came next is in [Claude Code hooks: turning written rules into ones the agent can't skip](/blog/claude-code-hooks-that-enforce-the-rules).
