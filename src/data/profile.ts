@@ -11,6 +11,9 @@ const email = "oriolomb@gmail.com";
 const github = "https://github.com/oriolmaciasdev";
 const linkedin = "https://linkedin.com/in/oriolmaciasbadosa";
 
+/** Public repository of this site, with its full history. */
+export const SITE_REPO = `${github}/oriolmacias.dev`;
+
 export const profile = {
   fullName: "Oriol Macias",
   dateOfBirth: "1994",

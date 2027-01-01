@@ -1,0 +1,137 @@
+---
+/**
+ * How the site has changed, shared by /evolution (en) and /{es,fr,de}/evolution.
+ * Versions and measurements live in src/data/evolution.ts; page text in the
+ * locale files under `evolution.*`.
+ * @file src/components/EvolutionPage.astro
+ */
+import Layout from '../layouts/Layout.astro';
+import { messages, normalizeLang, DATE_LOCALE } from '../i18n';
+import { SITE_REPO, SITE_URL } from '../data/profile';
+import { SITE_VERSIONS } from '../data/evolution';
+
+export interface Props {
+  lang: string;
+}
+
+const { lang } = Astro.props;
+const code = normalizeLang(lang);
+const t = messages(lang).evolution;
+const path = code === 'en' ? '/evolution' : `/${code}/evolution`;
+
+const dateFormat = new Intl.DateTimeFormat(DATE_LOCALE[code], {
+  day: 'numeric',
+  month: 'long',
+  year: 'numeric',
+  timeZone: 'UTC',
+});
+const byteUnit = code === 'fr' ? 'o' : 'B';
+const size = (kb: number) =>
+  kb >= 1000
+    ? `${(kb / 1000).toLocaleString(DATE_LOCALE[code], { maximumFractionDigits: 1 })} M${byteUnit}`
+    : `${kb} K${byteUnit}`;
+
+const heaviest = Math.max(...SITE_VERSIONS.map((v) => v.downloadKb));
+const versions = SITE_VERSIONS.map((v) => ({
+  ...v,
+  displayDate: dateFormat.format(new Date(v.date)),
+  title: v.title[code],
+  body: v.body[code],
+  width: `${((v.downloadKb / heaviest) * 100).toFixed(1)}%`,
+}));
+
+const linkClass = 'text-accessible-brand-red underline underline-offset-2';
+const secondary = 'text-light-text-secondary dark:text-dark-text-secondary';
+---
+
+<Layout title={t.meta.title} description={t.meta.description} lang={lang} canonicalUrl={`${SITE_URL}${path}`} cvHead={false}>
+  <article class="evolution">
+    <h1 class="text-3xl sm:text-4xl font-bold tracking-tight mb-4">{t.title}</h1>
+    <p class="text-lg max-w-[65ch]">{t.intro}</p>
+
+    <h2 class="text-2xl font-bold mt-10 mb-4">{t.chartHeading}</h2>
+    <ul class="space-y-3">
+      {
+        versions.map((v) => (
+          <li class="bar-row">
+            <span class={`text-sm ${secondary}`}>{v.displayDate}</span>
+            <span class="bar-track" aria-hidden="true">
+              <span class="block h-full bg-brand-red" style={`width:${v.width}`} />
+            </span>
+            <span class="font-bold tabular-nums">{size(v.downloadKb)}</span>
+          </li>
+        ))
+      }
+    </ul>
+    <p class={`text-sm mt-4 ${secondary}`}>{t.method}</p>
+
+    <h2 class="text-2xl font-bold mt-14 mb-6">{t.versionsHeading}</h2>
+    <ol class="space-y-14">
+      {
+        versions.map((v) => (
+          <li>
+            <p class={`text-sm mb-1 ${secondary}`}>
+              <time datetime={v.date}>{v.displayDate}</time>
+            </p>
+            <h3 class="text-xl font-bold mb-2">{v.title}</h3>
+            <p class="max-w-[65ch] mb-3">{v.body}</p>
+            <p class="text-sm mb-4">
+              {t.download}: <strong>{size(v.downloadKb)}</strong> · {t.script}: <strong>{size(v.scriptKb)}</strong> ·{' '}
+              <a href={`${SITE_REPO}/tree/${v.commit}`} class={linkClass} rel="noopener">
+                {t.code}<span class="sr-only"> ({v.displayDate})</span>
+              </a>
+            </p>
+            <img
+              src={`/images/evolution/${v.image}-1280.webp`}
+              srcset={`/images/evolution/${v.image}-640.webp 640w, /images/evolution/${v.image}-1280.webp 1280w`}
+              sizes="(max-width: 1023px) calc(100vw - 2rem), 992px"
+              width="1280"
+              height="535"
+              loading="lazy"
+              decoding="async"
+              alt={`${t.alt} ${v.displayDate}`}
+              class="w-full h-auto border border-light-border dark:border-dark-border"
+            />
+          </li>
+        ))
+      }
+    </ol>
+
+    <h2 class="text-2xl font-bold mt-14 mb-3">{t.codeHeading}</h2>
+    <p class="max-w-[65ch]">
+      {t.codeBody} <a href={SITE_REPO} class={linkClass} rel="noopener">{t.codeLink}</a>.
+    </p>
+  </article>
+</Layout>
+
+<style>
+  .evolution {
+    line-height: 1.65;
+  }
+  .evolution h1,
+  .evolution h2,
+  .evolution h3 {
+    line-height: 1.25;
+    text-wrap: balance;
+  }
+  .bar-row {
+    display: grid;
+    grid-template-columns: 11rem minmax(0, 1fr) 5rem;
+    align-items: center;
+    gap: 0.25rem 1rem;
+  }
+  .bar-track {
+    display: block;
+    height: 1.5rem;
+  }
+  @media (max-width: 639px) {
+    .bar-row {
+      grid-template-columns: minmax(0, 1fr) auto;
+    }
+    .bar-track {
+      grid-row: 2;
+      grid-column: 1 / -1;
+      height: 1rem;
+    }
+  }
+</style>

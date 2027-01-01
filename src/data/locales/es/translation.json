@@ -58,7 +58,8 @@
     "backToTop": "Volver arriba",
     "downloadCvLabel": "Descargar CV en formato PDF",
     "downloadCv": "Descargar CV",
-    "legal": "Aviso legal y privacidad"
+    "legal": "Aviso legal y privacidad",
+    "evolution": "Cómo ha cambiado esta web"
   },
   "navbar": {
     "downloadCV": "Descargar CV",
@@ -143,5 +144,23 @@
     "cdnLink": "Cloudflare",
     "objectHeading": "Derecho de oposición",
     "objectBody": "Puedes oponerte en cualquier momento al tratamiento descrito aquí, que se basa en el interés legítimo. Dímelo en un correo, también en el primero que me envíes, y dejaré de tratar tus datos salvo que existan motivos legítimos imperiosos que prevalezcan sobre tus intereses."
+  },
+  "evolution": {
+    "meta": {
+      "title": "Cómo ha cambiado esta web — Oriol Macias",
+      "description": "Cinco versiones de oriolmacias.dev desde marzo de 2025: cómo era cada una, qué mejoró y cuánto pesa."
+    },
+    "title": "De 4,5 MB a menos de 400 KB: así ha cambiado esta web",
+    "intro": "Llevo mejorando esta web desde marzo de 2025. Estas son cinco versiones reales, reconstruidas con el código de cada día.",
+    "chartHeading": "Lo que descarga una primera visita",
+    "download": "Descarga",
+    "script": "JavaScript",
+    "method": "Medido en mi ordenador con la portada en inglés y sin compresión. La web publicada envía menos.",
+    "versionsHeading": "Las cinco versiones",
+    "alt": "Parte superior de la portada el",
+    "code": "Ver el código de ese día",
+    "codeHeading": "El historial es público",
+    "codeBody": "Todos los commits desde el primer día están en GitHub, con su fecha.",
+    "codeLink": "Abrir el repositorio"
   }
 }

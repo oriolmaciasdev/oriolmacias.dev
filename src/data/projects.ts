@@ -148,6 +148,7 @@ const personalProjectsData = [
         },
         technologies: ["Astro", "Tailwind CSS", "TypeScript", "i18n", "PWA"],
         icon: "id-card",
+        githubUrl: "https://github.com/oriolmaciasdev/oriolmacias.dev",
         highlight: true,
         keyFeatures: {
             en: [

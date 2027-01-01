@@ -58,7 +58,8 @@
     "backToTop": "Back to top",
     "downloadCvLabel": "Download CV in PDF format",
     "downloadCv": "Download CV",
-    "legal": "Legal notice & privacy"
+    "legal": "Legal notice & privacy",
+    "evolution": "How this site has changed"
   },
   "navbar": {
     "downloadCV": "Download CV",
@@ -143,5 +144,23 @@
     "cdnLink": "Cloudflare",
     "objectHeading": "Right to object",
     "objectBody": "You can object at any time to the processing described here, which is based on legitimate interest. Tell me in an email, including your first one, and I will stop processing your data unless there are compelling legitimate grounds that override your interests."
+  },
+  "evolution": {
+    "meta": {
+      "title": "How this site has changed — Oriol Macias",
+      "description": "Five versions of oriolmacias.dev since March 2025: what each one looked like, what improved and how much it weighs."
+    },
+    "title": "From 4.5 MB to under 400 KB: how this site has changed",
+    "intro": "I have been improving this site since March 2025. These are five real versions, rebuilt from the code of each day.",
+    "chartHeading": "What a first visit downloads",
+    "download": "Download",
+    "script": "JavaScript",
+    "method": "Measured on my computer on the English home page, without compression. The live site sends less.",
+    "versionsHeading": "The five versions",
+    "alt": "Top of the home page on",
+    "code": "See the code from that day",
+    "codeHeading": "The history is public",
+    "codeBody": "Every commit since the first day is on GitHub, with its date.",
+    "codeLink": "Open the repository"
   }
 }
