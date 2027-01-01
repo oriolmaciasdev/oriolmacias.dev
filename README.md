@@ -6,6 +6,7 @@
 
 [![Live site](https://img.shields.io/badge/live-oriolmacias.dev-D83333?style=for-the-badge)](https://oriolmacias.dev)
 
+[![CI](https://github.com/oriolmaciasdev/oriolmacias.dev/actions/workflows/ci.yml/badge.svg)](https://github.com/oriolmaciasdev/oriolmacias.dev/actions/workflows/ci.yml)
 ![Lighthouse 100 ×5](https://img.shields.io/badge/Lighthouse-100%20×%205-success?logo=lighthouse&logoColor=white)
 ![Astro](https://img.shields.io/badge/Astro-7-BC52EE?logo=astro&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38BDF8?logo=tailwindcss&logoColor=white)
@@ -53,6 +54,8 @@ Add a real screenshot at docs/preview.png and uncomment:
 > Requires **Node 24+** and **pnpm 11** (bundled via Corepack).
 
 ```bash
+git clone https://github.com/oriolmaciasdev/oriolmacias.dev.git
+cd oriolmacias.dev
 pnpm install
 pnpm run dev        # http://localhost:4321
 ```
@@ -108,6 +111,12 @@ a Netlify deploy preview with a Lighthouse run:
 - `pnpm run check:structured-data` — validates the JSON-LD emitted into `dist/`
 
 `astro check` (types), `eslint`, `pnpm test` and `pnpm run check` are all green on every change.
+
+## 🕰️ History
+
+The commits go back to March 2025. [oriolmacias.dev/evolution](https://oriolmacias.dev/evolution) shows five
+of those versions. This repository was created in January 2027 from a private one, without some internal
+notes and files: pull request numbers up to #151 in commit messages refer to that one.
 
 ## 📄 License
 

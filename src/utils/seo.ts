@@ -294,6 +294,9 @@ export const CONTENT_REVISED = "2026-12-24T00:00:00Z";
 /** Last revision of the legal notice (/legal and /{es,fr,de}/legal). Bump when its text changes. */
 export const LEGAL_REVISED = "2026-12-20T00:00:00Z";
 
+/** Last revision of /evolution and /{es,fr,de}/evolution. Bump when a version is added. */
+export const EVOLUTION_REVISED = "2027-01-01T00:00:00Z";
+
 interface ProfilePageSchema {
     "@context": string;
     "@type": "ProfilePage";

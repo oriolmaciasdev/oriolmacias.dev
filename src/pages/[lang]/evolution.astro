@@ -1,0 +1,15 @@
+---
+/**
+ * How the site has changed, for non-default locales: /es/evolution, /fr/evolution, /de/evolution.
+ * @file src/pages/[lang]/evolution.astro
+ */
+import EvolutionPage from '../../components/EvolutionPage.astro';
+
+export function getStaticPaths() {
+  return [{ params: { lang: 'es' } }, { params: { lang: 'fr' } }, { params: { lang: 'de' } }];
+}
+
+const { lang = 'es' } = Astro.params;
+---
+
+<EvolutionPage lang={lang} />

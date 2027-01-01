@@ -54,6 +54,7 @@ const {
 
 const { footer } = messages(lang);
 const legalHref = lang === "en" ? "/legal" : `/${lang}/legal`;
+const evolutionHref = lang === "en" ? "/evolution" : `/${lang}/evolution`;
 
 // Open Graph locale per language (BCP-47 → OG locale format)
 const OG_LOCALES: Record<string, string> = {
@@ -362,6 +363,12 @@ const isMultilingualPage =
                     class="text-xs py-1 self-center md:self-start text-light-text-secondary dark:text-dark-text-secondary underline underline-offset-2"
                   >
                     {footer.legal}
+                  </a>
+                  <a
+                    href={evolutionHref}
+                    class="text-xs py-1 self-center md:self-start text-light-text-secondary dark:text-dark-text-secondary underline underline-offset-2"
+                  >
+                    {footer.evolution}
                   </a>
                 </div>
                 <!-- Back to top — true center column -->
